@@ -19,9 +19,9 @@ This repository contains complete solutions for the first three tasks from the C
 
 ```text
 CodeAlpha_FullStackTasks/
-├── task-1-simple-ecommerce-store/
-├── task-2-social-media-platform/
-└── task-3-project-management-tool/
+- task-1-simple-ecommerce-store/
+- task-2-social-media-platform/
+- task-3-project-management-tool/
 ```
 
 ## How to Run
@@ -72,4 +72,3 @@ Then open the shown localhost URL in your browser.
 ## Suggested GitHub Repository Name
 
 `CodeAlpha_FullStackTasks`
-
